@@ -1,0 +1,781 @@
+{
+ "Anartia jatrophae jatrophae": {
+  "checklist_numero": "3077",
+  "nivel": "subespecie",
+  "paginas": [
+   1041
+  ],
+  "grupo": [
+   "Siproeta"
+  ]
+ },
+ "Antirrhea undulata": {
+  "checklist_numero": "3218",
+  "nivel": "especie",
+  "paginas": [
+   1110
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Brassolis sophorae": {
+  "checklist_numero": "3241",
+  "nivel": "especie",
+  "paginas": [
+   1118
+  ],
+  "grupo": [
+   "Caligo"
+  ]
+ },
+ "Brassolis sophorae luridus": {
+  "checklist_numero": "3241",
+  "nivel": "subespecie",
+  "paginas": [
+   1118
+  ],
+  "grupo": [
+   "Caligo"
+  ]
+ },
+ "Caerois chorinaeus": {
+  "checklist_numero": "3219",
+  "nivel": "especie",
+  "paginas": [
+   1110
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Caerois chorinaeus chorinaeus": {
+  "checklist_numero": "3219",
+  "nivel": "subespecie",
+  "paginas": [
+   1110
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Caerois gerdrudtus": {
+  "checklist_numero": "3220",
+  "nivel": "especie",
+  "paginas": [
+   1110
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Caligo atreus": {
+  "checklist_numero": "3242",
+  "nivel": "especie",
+  "paginas": [
+   1118
+  ],
+  "grupo": [
+   "Caligo"
+  ]
+ },
+ "Caligo atreus agesilaus": {
+  "checklist_numero": "3242",
+  "nivel": "subespecie",
+  "paginas": [
+   1118
+  ],
+  "grupo": [
+   "Caligo"
+  ]
+ },
+ "Caligo atreus ajax": {
+  "checklist_numero": "3242",
+  "nivel": "subespecie",
+  "paginas": [
+   1118,
+   1119
+  ],
+  "grupo": [
+   "Caligo"
+  ]
+ },
+ "Caligo brasiliensis galba": {
+  "checklist_numero": "3243",
+  "nivel": "subespecie",
+  "paginas": [
+   1119
+  ],
+  "grupo": [
+   "Caligo"
+  ]
+ },
+ "Caligo brasiliensis morpheus": {
+  "checklist_numero": "3243",
+  "nivel": "subespecie",
+  "paginas": [
+   1119
+  ],
+  "grupo": [
+   "Caligo"
+  ]
+ },
+ "Caligo eurilochus": {
+  "checklist_numero": "3244",
+  "nivel": "especie",
+  "paginas": [
+   1119
+  ],
+  "grupo": [
+   "Caligo"
+  ]
+ },
+ "Caligo eurilochus eurilochus": {
+  "checklist_numero": "3244",
+  "nivel": "especie",
+  "paginas": [
+   1119,
+   1120
+  ],
+  "grupo": [
+   "Caligo"
+  ]
+ },
+ "Caligo eurilochus livius": {
+  "checklist_numero": "3244",
+  "nivel": "subespecie",
+  "paginas": [
+   1120
+  ],
+  "grupo": [
+   "Caligo"
+  ]
+ },
+ "Caligo idomeneus": {
+  "checklist_numero": "3245",
+  "nivel": "especie",
+  "paginas": [
+   1120
+  ],
+  "grupo": [
+   "Caligo"
+  ]
+ },
+ "Caligo illioneus oberon": {
+  "checklist_numero": "3246",
+  "nivel": "subespecie",
+  "paginas": [
+   1120
+  ],
+  "grupo": [
+   "Caligo"
+  ]
+ },
+ "Colobura annulata": {
+  "checklist_numero": "3055",
+  "nivel": "especie",
+  "paginas": [
+   1033
+  ],
+  "grupo": [
+   "Colobura"
+  ]
+ },
+ "Colobura dirce": {
+  "checklist_numero": "3056",
+  "nivel": "especie",
+  "paginas": [
+   1033,
+   1034
+  ],
+  "grupo": [
+   "Colobura"
+  ]
+ },
+ "Danaus gilippus": {
+  "checklist_numero": "2523",
+  "nivel": "especie",
+  "paginas": [
+   806
+  ],
+  "grupo": [
+   "Danaus"
+  ]
+ },
+ "Danaus plexippus nigrippus": {
+  "checklist_numero": "2524",
+  "nivel": "subespecie",
+  "paginas": [
+   806
+  ],
+  "grupo": [
+   "Danaus"
+  ]
+ },
+ "Eueides tales calathus": {
+  "checklist_numero": "2752",
+  "nivel": "subespecie",
+  "paginas": [
+   892
+  ],
+  "grupo": [
+   "Heliconius"
+  ]
+ },
+ "Eueides tales cognata": {
+  "checklist_numero": "2752",
+  "nivel": "subespecie",
+  "paginas": [
+   892
+  ],
+  "grupo": [
+   "Heliconius"
+  ]
+ },
+ "Eueides vibilia unifasciatus": {
+  "checklist_numero": "2753",
+  "nivel": "subespecie",
+  "paginas": [
+   892
+  ],
+  "grupo": [
+   "Heliconius"
+  ]
+ },
+ "Eueides vibilia vialis": {
+  "checklist_numero": "2753",
+  "nivel": "subespecie",
+  "paginas": [
+   892
+  ],
+  "grupo": [
+   "Heliconius"
+  ]
+ },
+ "Eueides vibilia vicinalis": {
+  "checklist_numero": "2753",
+  "nivel": "especie",
+  "paginas": [
+   892
+  ],
+  "grupo": [
+   "Heliconius"
+  ]
+ },
+ "Forbestra olivencia": {
+  "checklist_numero": "",
+  "nivel": "revisar_nomenclatura",
+  "paginas": [
+   817
+  ],
+  "grupo": [
+   "Mechanitis"
+  ]
+ },
+ "Hamadryas amphinome": {
+  "checklist_numero": "2928",
+  "nivel": "especie",
+  "paginas": [
+   976
+  ],
+  "grupo": [
+   "Hamadryas"
+  ]
+ },
+ "Hamadryas amphinome amphinome": {
+  "checklist_numero": "2928",
+  "nivel": "subespecie",
+  "paginas": [
+   976
+  ],
+  "grupo": [
+   "Hamadryas"
+  ]
+ },
+ "Hamadryas amphinome fumosa": {
+  "checklist_numero": "2928",
+  "nivel": "subespecie",
+  "paginas": [
+   976
+  ],
+  "grupo": [
+   "Hamadryas"
+  ]
+ },
+ "Heliconius antiochus antiochus": {
+  "checklist_numero": "2754",
+  "nivel": "subespecie",
+  "paginas": [
+   892,
+   893
+  ],
+  "grupo": [
+   "Heliconius"
+  ]
+ },
+ "Heliconius aoede": {
+  "checklist_numero": "",
+  "nivel": "revisar_nomenclatura",
+  "paginas": [
+   893
+  ],
+  "grupo": [
+   "Heliconius"
+  ]
+ },
+ "Heliconius aoede bartletti": {
+  "checklist_numero": "",
+  "nivel": "sin_match",
+  "paginas": [
+   893
+  ],
+  "grupo": [
+   "Heliconius"
+  ]
+ },
+ "Heliconius aoede lucretius": {
+  "checklist_numero": "",
+  "nivel": "sin_match",
+  "paginas": [
+   893
+  ],
+  "grupo": [
+   "Heliconius"
+  ]
+ },
+ "Heliconius atthis": {
+  "checklist_numero": "2756",
+  "nivel": "especie",
+  "paginas": [
+   893
+  ],
+  "grupo": [
+   "Heliconius"
+  ]
+ },
+ "Heliconius burneyi burneyi": {
+  "checklist_numero": "2757",
+  "nivel": "subespecie",
+  "paginas": [
+   893,
+   894
+  ],
+  "grupo": [
+   "Heliconius"
+  ]
+ },
+ "Heliconius burneyi huebneri": {
+  "checklist_numero": "2757",
+  "nivel": "subespecie",
+  "paginas": [
+   894
+  ],
+  "grupo": [
+   "Heliconius"
+  ]
+ },
+ "Heliconius charithonia bassleri": {
+  "checklist_numero": "2761",
+  "nivel": "subespecie",
+  "paginas": [
+   894
+  ],
+  "grupo": [
+   "Heliconius"
+  ]
+ },
+ "Heliconius chestertonii": {
+  "checklist_numero": "",
+  "nivel": "sin_match",
+  "paginas": [
+   894
+  ],
+  "grupo": [
+   "Heliconius"
+  ]
+ },
+ "Hypanartia charon": {
+  "checklist_numero": "3058",
+  "nivel": "especie",
+  "paginas": [
+   1034
+  ],
+  "grupo": [
+   "Colobura"
+  ]
+ },
+ "Hypanartia cinderella": {
+  "checklist_numero": "3057",
+  "nivel": "especie",
+  "paginas": [
+   1034
+  ],
+  "grupo": [
+   "Colobura"
+  ]
+ },
+ "Hypolimnas misippus": {
+  "checklist_numero": "3081",
+  "nivel": "especie",
+  "paginas": [
+   1042
+  ],
+  "grupo": [
+   "Siproeta"
+  ]
+ },
+ "Lycorea halia atergatis": {
+  "checklist_numero": "2525",
+  "nivel": "subespecie",
+  "paginas": [
+   806
+  ],
+  "grupo": [
+   "Danaus"
+  ]
+ },
+ "Mechanitis lysimnia macrinus": {
+  "checklist_numero": "2712",
+  "nivel": "subespecie",
+  "paginas": [
+   817
+  ],
+  "grupo": [
+   "Mechanitis"
+  ]
+ },
+ "Mechanitis lysimnia ocona": {
+  "checklist_numero": "2712",
+  "nivel": "especie",
+  "paginas": [
+   817
+  ],
+  "grupo": [
+   "Mechanitis"
+  ]
+ },
+ "Mechanitis lysimnia roqueensis": {
+  "checklist_numero": "2712",
+  "nivel": "subespecie",
+  "paginas": [
+   817
+  ],
+  "grupo": [
+   "Mechanitis"
+  ]
+ },
+ "Mechanitis lysimnia utemaia": {
+  "checklist_numero": "2712",
+  "nivel": "subespecie",
+  "paginas": [
+   817,
+   818
+  ],
+  "grupo": [
+   "Mechanitis"
+  ]
+ },
+ "Mechanitis mazaeus fallax": {
+  "checklist_numero": "2713",
+  "nivel": "subespecie",
+  "paginas": [
+   818
+  ],
+  "grupo": [
+   "Mechanitis"
+  ]
+ },
+ "Mechanitis mazaeus mazaeus": {
+  "checklist_numero": "2713",
+  "nivel": "especie",
+  "paginas": [
+   818
+  ],
+  "grupo": [
+   "Mechanitis"
+  ]
+ },
+ "Mechanitis menapis": {
+  "checklist_numero": "2714",
+  "nivel": "especie",
+  "paginas": [
+   818
+  ],
+  "grupo": [
+   "Mechanitis"
+  ]
+ },
+ "Mechanitis menapis menapis": {
+  "checklist_numero": "2714",
+  "nivel": "subespecie",
+  "paginas": [
+   818,
+   819
+  ],
+  "grupo": [
+   "Mechanitis"
+  ]
+ },
+ "Mechanitis menapis occasiva": {
+  "checklist_numero": "2714",
+  "nivel": "subespecie",
+  "paginas": [
+   819
+  ],
+  "grupo": [
+   "Mechanitis"
+  ]
+ },
+ "Mechanitis messenoides": {
+  "checklist_numero": "2715",
+  "nivel": "especie",
+  "paginas": [
+   819
+  ],
+  "grupo": [
+   "Mechanitis"
+  ]
+ },
+ "Metamorpha elissa elissa": {
+  "checklist_numero": "3078",
+  "nivel": "subespecie",
+  "paginas": [
+   1041
+  ],
+  "grupo": [
+   "Siproeta"
+  ]
+ },
+ "Morpho achilles": {
+  "checklist_numero": "3221",
+  "nivel": "especie",
+  "paginas": [
+   1110
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho achilles achilles": {
+  "checklist_numero": "3221",
+  "nivel": "subespecie",
+  "paginas": [
+   1110
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho achilles patroclus": {
+  "checklist_numero": "3221",
+  "nivel": "subespecie",
+  "paginas": [
+   1110
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho achilles phokylides": {
+  "checklist_numero": "3221",
+  "nivel": "subespecie",
+  "paginas": [
+   1110
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho amathonte": {
+  "checklist_numero": "",
+  "nivel": "sin_match",
+  "paginas": [
+   1111
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho cisseis": {
+  "checklist_numero": "3222",
+  "nivel": "especie",
+  "paginas": [
+   1111
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho cisseis phanodemus": {
+  "checklist_numero": "3222",
+  "nivel": "subespecie",
+  "paginas": [
+   1111
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho cypris chrysonicus": {
+  "checklist_numero": "3223",
+  "nivel": "subespecie",
+  "paginas": [
+   1111
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho cypris cypris": {
+  "checklist_numero": "3223",
+  "nivel": "subespecie",
+  "paginas": [
+   1111
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho deidamia": {
+  "checklist_numero": "3224",
+  "nivel": "especie",
+  "paginas": [
+   1111
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho deidamia hermione": {
+  "checklist_numero": "3224",
+  "nivel": "subespecie",
+  "paginas": [
+   1112
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho deidamia neoptolemus": {
+  "checklist_numero": "3224",
+  "nivel": "especie",
+  "paginas": [
+   1112
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho helenor": {
+  "checklist_numero": "3226",
+  "nivel": "especie",
+  "paginas": [
+   1112
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho helenor macrophthalmus": {
+  "checklist_numero": "3226",
+  "nivel": "subespecie",
+  "paginas": [
+   1112,
+   1113
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho helenor peleides": {
+  "checklist_numero": "3226",
+  "nivel": "subespecie",
+  "paginas": [
+   1113
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho helenor popilius": {
+  "checklist_numero": "3226",
+  "nivel": "subespecie",
+  "paginas": [
+   1113
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho helenor theodorus": {
+  "checklist_numero": "3226",
+  "nivel": "subespecie",
+  "paginas": [
+   1113
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho marcus intermedia": {
+  "checklist_numero": "3227",
+  "nivel": "subespecie",
+  "paginas": [
+   1113
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Morpho menelaus": {
+  "checklist_numero": "3228",
+  "nivel": "especie",
+  "paginas": [
+   1113
+  ],
+  "grupo": [
+   "Morpho"
+  ]
+ },
+ "Pycina zamba zamba": {
+  "checklist_numero": "3066",
+  "nivel": "subespecie",
+  "paginas": [
+   1033
+  ],
+  "grupo": [
+   "Colobura"
+  ]
+ },
+ "Siproeta epaphus epaphus": {
+  "checklist_numero": "3079",
+  "nivel": "subespecie",
+  "paginas": [
+   1041
+  ],
+  "grupo": [
+   "Siproeta"
+  ]
+ },
+ "Siproeta stelenes biplagiata": {
+  "checklist_numero": "3080",
+  "nivel": "subespecie",
+  "paginas": [
+   1041,
+   1042
+  ],
+  "grupo": [
+   "Siproeta"
+  ]
+ },
+ "Siproeta stelenes meridionalis": {
+  "checklist_numero": "3080",
+  "nivel": "especie",
+  "paginas": [
+   1042
+  ],
+  "grupo": [
+   "Siproeta"
+  ]
+ }
+}

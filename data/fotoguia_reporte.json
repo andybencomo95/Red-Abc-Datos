@@ -1,0 +1,19 @@
+{
+ "paginas_guia": 1243,
+ "taxones_en_guia": 3899,
+ "match_exacto_especie": 2059,
+ "match_exacto_subespecie": 813,
+ "cobertura_especies": "2059/3642 (56.5%)",
+ "cobertura_subespecies": "813/2084 (39.0%)",
+ "revisar_nomenclatura_mismo_epiteto": 268,
+ "sin_match": 370,
+ "por_familia_paginas": {
+  "Nymphalidae": 403,
+  "Hesperiidae": 324,
+  "Riodinidae": 219,
+  "Lycaenidae": 107,
+  "Pieridae": 53,
+  "Papilionidae": 33,
+  "Hedylidae": 8
+ }
+}

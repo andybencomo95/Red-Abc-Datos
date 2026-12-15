@@ -1,0 +1,5 @@
+imagenes/
+raw/
+rag/
+__pycache__/
+*.pyc
