@@ -46,11 +46,17 @@ se propagan hacia abajo; quedan en las columnas `family/subfamily/tribe/subtribe
 4. **Endemismo, dos definiciones**: 301 filas con E vs 289 del Anexo 1; las 12 adicionales tienen
    rango más amplio (p. ej. `CO-BO,BR,GF`). Para el agente: la cifra oficial de endémicas es la
    del Anexo 1 (289) y se cita como tal.
-5. **El “3.877” de prensa no está en este documento**: el checklist declara 3.642 especies
-   confirmadas (+2.085 subespecies numeradas aparte = 5.727 taxa). Las cifras 3.877 (nota de
-   prensa Humboldt 2024) y ~3.949/3.950 (libros 2024) circulan asociadas al checklist pero no
-   aparecen en él. El agente debe decir 3.642 citando el checklist y mencionar la nota de prensa
-   sólo si se la pide, con su fuente.
+5. **ACTUALIZADO 2026-12-15 (auditoría de vigencia)**: el "3.877" NO es prensa: es la
+   **segunda edición de la Lista de chequeo (nov-2022)** por los mismos autores, anunciada
+   por el Instituto Humboldt el 2022-12-22 (3.877 especies / 218 endémicas). Este documento
+   (2021) declara 3.642 especies confirmadas (+2.085 subespecies = 5.727 taxa) y es la base
+   estructurada del proyecto. Regla vigente para el agente: responder **3.877 citando la
+   lista de chequeo actualizada (nov-2022, Humboldt)** y mencionar que la edición 2021
+   (3.642) es la base estructurada que usa. Cifras posteriores (~3.920 Jaramillo abr-2024;
+   ~3.949 libros 2024) son de prensa, sin checklist público verificado. Corrección de
+   datación: una versión anterior de esta nota fechaba la nota Humboldt como 2024 (la nota
+   es del 22-dic-2022) y decía que el 3.877 "no aparece en este documento" — cierto para el
+   PDF de 2021, pero el 3.877 sí está en la segunda edición publicada después.
 6. **`taxon_autor_anio`** conserva el texto impreso (taxon + autor + año juntos); no se separa por
    heurística para no corromper paréntesis ni autores compuestos.
 7. **Género anterior**: 481 filas lo traen (coincide con la nota del documento: cambios de género
