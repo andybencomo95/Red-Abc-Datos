@@ -1,5 +1,17 @@
 Tiles desconocido_N retirados del indice (auditoria Cleanlab 2026-12-16): 105 PNGs de la
-foto-guia 2024 que el join por pagina no pudo resolver a especie del checklist. Estaban dentro
-del indice de produccion (violaban S6: el agente podia ofrecer "desconocido 763" como candidato
-y falseaban el conteo de taxones). Pendientes de curacion humana: unlas cada carpeta a su
-especie via paginas de la foto-guia y reinsertar SOLO las confirmadas.
+foto-guia 2024 que el join por pagina no pudo resolver a especie del checklist.
+
+Estado de la curadoria (2026-12-17):
+- 9 fusionados: regla de pagina unica del fotoguia_indice (propuesta en
+  ../../notas/propuesta_curador_desconocidos.csv) -> Spathilepia clonius, Nerula fibrena,
+  Parelbella macleannani, Zariaspes mys, Libytheana carinenta.
+- 11 descartados CON EVIDENCIA: varianza de pixeles < 80 (recortes vacios/blancos de la
+  extraccion; inservibles como referencia). Lista en desconocido_estadisticas.json.
+- 85 restantes: AMBIGUAS para curadoria humana. 83 rankeadas por similitud al centroide de
+  sus taxones candidatos (modelos/curador_rankeo.json en el repo del agente) y 1 verificada
+  visualmente (p39_c1_r1: amarilla con bandas; NINGUNO de los 5 candidatos de la pagina
+  coincide — telemus/warreni negro-naranja, leucomelas gris-manchas, infa/infernalis cafe
+  con puntos). El ranking por embeddings NO es confiable para estos casos y la verificacion
+  visual requiere los pies de foto del PDF original o experticia de genero (Hesperiidae).
+Accion para el curador: resolver desde el PDF de la foto-guia (pies de foto) o desde la
+segunda edicion del checklist; NO inferir por similitud.
