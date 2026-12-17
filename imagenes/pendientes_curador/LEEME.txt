@@ -1,0 +1,5 @@
+Tiles desconocido_N retirados del indice (auditoria Cleanlab 2026-12-16): 105 PNGs de la
+foto-guia 2024 que el join por pagina no pudo resolver a especie del checklist. Estaban dentro
+del indice de produccion (violaban S6: el agente podia ofrecer "desconocido 763" como candidato
+y falseaban el conteo de taxones). Pendientes de curacion humana: unlas cada carpeta a su
+especie via paginas de la foto-guia y reinsertar SOLO las confirmadas.
