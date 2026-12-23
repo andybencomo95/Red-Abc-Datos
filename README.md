@@ -14,7 +14,11 @@ data/
                              con evidencia (99%); 3 homonimias falsas documentadas
   fotoguia_indice.csv        foto-guía 2024 → páginas (3.899 taxones) + enlaces
                              via_equivalencia al checklist
-  caracteres_regionales.csv  evidencia regional por departamento
+  caracteres_regionales.csv  evidencia regional por departamento (guias nacionales + legacy)
+  regionales_gbif.csv        presencia por departamento desde ocurrencias GBIF.org Colombia
+                             (15.909 filas, 2.250 taxones, 33 departamentos; match estricto
+                             de especie; generado por scripts/importar_gbif_regional.py,
+                             crudo en raw/gbif_regional/ - excluido de git)
   caracteres_lookalike.csv   grupos de especies parecidas con su carácter diagnóstico
   glosario.csv               términos científicos + coloquiales colombianos
   fichas_especies_v1.md      7 fichas con voz del agente

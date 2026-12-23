@@ -66,3 +66,24 @@
 - Regla aplicada: r2 restaurada (md5 verificado) y sigue en producción; r5 archivada en
   modelos/fine_tuned_r5.{pt,onnx} + fine_tuning_resultado_r5.json. Detalle y opciones para
   la ronda 6 en Projecto-AGENTE-IA-REDABC/odd/notas-foto.md.
+
+## Ocurrencias GBIF.org Colombia para evidencia regional (T11, 2026-12-23)
+
+- Fuente externa autorizada por el usuario: API pública de GBIF (`https://api.gbif.org/v1`).
+- Script: `scripts/importar_gbif_regional.py` (`--fetch` reanudable, `--build`). Crudo en
+  `raw/gbif_regional/especies.jsonl` + `resumen_fetch.json`/`resumen_build.json` (raw está
+  excluido de git; el build es reproducible con el script). Salida versionada:
+  `data/regionales_gbif.csv`.
+- Por cada binomial del checklist: `species/match` y solo se acepta EXACT de rango
+  especie con el mismo binomio; luego `occurrence/search` con `speciesKey` aceptada,
+  `country=CO`, `facet=stateProvince`, `facetLimit=100`, `limit=0`.
+- Fetch: 3.642 consultadas, 0 errores finales (5 errores 429 se reintentaron), 2.809
+  matches estrictos, 2.253 especies con registros en Colombia. Build: 15.909 filas
+  taxón-departamento, 2.250 taxones, 33 departamentos.
+- Regla de mapeo: solo departamentos colombianos reconocidos, con grafías documentadas de
+  GBIF; provincias extranjeras o desconocidas se descartan (no se adivinan). Los nombres
+  raros no mapeados quedan listados en `resumen_build.json` para revisión futura.
+- Uso: evidencia de presencia regional (filtro por departamento de la clave y pista
+  regional de confirmación). Es presencia de ocurrencias, no una confirmación: el
+  evaluador muestra que amplía cobertura (66,8% -> 88,0%) pero baja la tasa condicional
+  (89,8% -> 84,7% por ensayo); no se usa para cambiar taxonomía, checklist ni conteos.
